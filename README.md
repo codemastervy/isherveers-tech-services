@@ -4,6 +4,8 @@ Static site for Isherveer's Tech Services (computer/IT support, drone aerial
 photography, and custom 3D printing in Rotorua, NZ), hosted on GitHub Pages.
 Plain HTML/CSS/JS — no build step, no framework.
 
+<img src="docs/screenshot.png" alt="Home page of the site" width="820">
+
 ## Pages
 
 | File | Page |
