@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact — Isherveer's Tech Services</title>
 <meta name="description" content="Get in touch about computer support, drone photography, or a custom 3D print in Rotorua, NZ.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://makerworld.bblmw.com; frame-src https://docs.google.com https://drive.google.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://codemastervy.github.io/isherveers-tech-services/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact — Isherveer's Tech Services">
+<meta property="og:description" content="Get in touch about computer support, drone photography, or a custom 3D print in Rotorua, NZ.">
+<meta property="og:url" content="https://codemastervy.github.io/isherveers-tech-services/contact.html">
+<meta property="og:image" content="https://codemastervy.github.io/isherveers-tech-services/docs/screenshot.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -12,6 +21,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="masthead">
   <div class="wrap">
@@ -22,18 +32,18 @@
         <span class="sub">ROTORUA, NZ</span>
       </span>
     </a>
-    <button class="navtoggle" aria-expanded="false" aria-label="Toggle menu">Menu</button>
-    <nav class="mainnav">
+    <button class="navtoggle" aria-expanded="false" aria-controls="mainnav">Menu</button>
+    <nav class="mainnav" id="mainnav" aria-label="Main">
       <a href="index.html">Home</a>
       <a href="it-support.html">IT Support</a>
       <a href="drone-photography.html">Drone Photography</a>
       <a href="3d-printing.html">3D Printing</a>
-      <a href="contact.html" class="active">Contact</a>
+      <a href="contact.html" class="active" aria-current="page">Contact</a>
     </nav>
   </div>
 </header>
 
-<main>
+<main id="main">
   <section class="page-head">
     <div class="wrap col">
       <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
@@ -71,11 +81,43 @@
           <p style="color:var(--ink-dim); margin-bottom:16px;">Fill this in and it comes straight through by email — usually get back to you within a day.</p>
 
           <div class="form-frame">
-            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfbNz7OF5ait2bOik7FixN0OnDrIF1il9GucG0EOQ1L7ENrhA/viewform?embedded=true" title="Job request form">Loading…</iframe>
+            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfbNz7OF5ait2bOik7FixN0OnDrIF1il9GucG0EOQ1L7ENrhA/viewform?embedded=true" title="Job request form" loading="lazy">Loading…</iframe>
           </div>
+          <p class="form-link"><a href="https://docs.google.com/forms/d/e/1FAIpQLSfbNz7OF5ait2bOik7FixN0OnDrIF1il9GucG0EOQ1L7ENrhA/viewform" target="_blank" rel="noopener">Form not showing? Open it in a new tab →</a></p>
         </div>
 
       </div>
+    </div>
+  </section>
+
+  <section class="tight" id="message">
+    <div class="wrap col">
+      <h2>Or let this write the message</h2>
+      <p style="color:var(--ink-dim);">Fill in what you know, then paste it into Messenger or send it as an email. Nothing is sent or saved by this page.</p>
+      <form class="composer">
+        <label>What do you need?
+          <select name="service">
+            <option value="">Not sure yet</option>
+            <option value="it">Computer / IT support</option>
+            <option value="drone">Drone aerial photography</option>
+            <option value="print">Custom 3D printing</option>
+          </select>
+        </label>
+        <label>What's it about?
+          <textarea name="about" rows="4" maxlength="1500"></textarea>
+        </label>
+        <div class="composer-row">
+          <label>Which suburb or town? <input name="where" maxlength="80" autocomplete="address-level2"></label>
+          <label>Needed by when? <input name="when" maxlength="80"></label>
+        </div>
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" data-do="copy">Copy the message</button>
+          <a class="btn btn-ghost" data-do="email" href="mailto:dailyvloggerstudios@gmail.com">Write it as an email</a>
+        </div>
+        <p class="composer-status" role="status"></p>
+        <pre class="composer-text" tabindex="0" aria-label="Your message"></pre>
+      </form>
+      <noscript><p>This part needs JavaScript. The form and links above work without it.</p></noscript>
     </div>
   </section>
 
@@ -88,7 +130,7 @@
       <div class="farea">ROTORUA &amp; BAY OF PLENTY, NZ</div>
       <div class="farea" style="margin-top:10px;"><a href="https://www.facebook.com/isherveer/" target="_blank" rel="noopener" style="color:var(--teal);">Message on Facebook →</a></div>
     </div>
-    <nav>
+    <nav aria-label="Footer">
       <a href="it-support.html">IT Support</a>
       <a href="drone-photography.html">Drone Photography</a>
       <a href="3d-printing.html">3D Printing</a>
