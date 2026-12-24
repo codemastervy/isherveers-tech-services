@@ -3,15 +3,70 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Isherveer's Tech Services — Computer help, drone photography & 3D printing in Rotorua</title>
+<title>Isherveer's Tech Services — Computer help, drone photography &amp; 3D printing in Rotorua</title>
 <meta name="description" content="Local computer/IT support, drone aerial photography, and custom 3D printing in Rotorua, NZ. Fast, affordable, and reliable.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://makerworld.bblmw.com; frame-src https://docs.google.com https://drive.google.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="canonical" href="https://codemastervy.github.io/isherveers-tech-services/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Isherveer's Tech Services — Computer help, drone photography &amp; 3D printing in Rotorua">
+<meta property="og:description" content="Local computer/IT support, drone aerial photography, and custom 3D printing in Rotorua, NZ. Fast, affordable, and reliable.">
+<meta property="og:url" content="https://codemastervy.github.io/isherveers-tech-services/">
+<meta property="og:image" content="https://codemastervy.github.io/isherveers-tech-services/docs/screenshot.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Isherveer's Tech Services",
+  "url": "https://codemastervy.github.io/isherveers-tech-services/",
+  "description": "Local computer/IT support, drone aerial photography, and custom 3D printing in Rotorua, NZ. Fast, affordable, and reliable.",
+  "image": "https://codemastervy.github.io/isherveers-tech-services/docs/screenshot.png",
+  "areaServed": [
+    "Rotorua",
+    "Bay of Plenty"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Rotorua",
+    "addressCountry": "NZ"
+  },
+  "sameAs": [
+    "https://www.facebook.com/isherveer/"
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Computer / IT support"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Drone aerial photography"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Custom 3D printing"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="masthead">
   <div class="wrap">
@@ -22,9 +77,9 @@
         <span class="sub">ROTORUA, NZ</span>
       </span>
     </a>
-    <button class="navtoggle" aria-expanded="false" aria-label="Toggle menu">Menu</button>
-    <nav class="mainnav">
-      <a href="index.html" class="active">Home</a>
+    <button class="navtoggle" aria-expanded="false" aria-controls="mainnav">Menu</button>
+    <nav class="mainnav" id="mainnav" aria-label="Main">
+      <a href="index.html" class="active" aria-current="page">Home</a>
       <a href="it-support.html">IT Support</a>
       <a href="drone-photography.html">Drone Photography</a>
       <a href="3d-printing.html">3D Printing</a>
@@ -33,7 +88,7 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 
   <section class="ticket">
     <div class="wrap col">
@@ -54,7 +109,7 @@
 
       <div class="btn-row">
         <a class="btn btn-primary" href="https://www.facebook.com/isherveer/" target="_blank" rel="noopener">Message on Facebook →</a>
-        <a class="btn btn-ghost" href="contact.html">Get a quote</a>
+        <a class="btn btn-ghost" href="contact.html#message">Get a quote</a>
       </div>
     </div>
 
@@ -198,7 +253,7 @@
       <div class="farea">ROTORUA &amp; BAY OF PLENTY, NZ</div>
       <div class="farea" style="margin-top:10px;"><a href="https://www.facebook.com/isherveer/" target="_blank" rel="noopener" style="color:var(--teal);">Message on Facebook →</a></div>
     </div>
-    <nav>
+    <nav aria-label="Footer">
       <a href="it-support.html">IT Support</a>
       <a href="drone-photography.html">Drone Photography</a>
       <a href="3d-printing.html">3D Printing</a>
